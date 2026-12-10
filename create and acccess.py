@@ -19,9 +19,10 @@ for i in range(n):
     marks.append(mark)
 print("Marks list:", marks)
 
-Q4: 
+Q4: The third mark in [78, 85, 62, 90, 71] was typed wrongly. Change it to 95. Then add a late student's mark, 88, at the end.
 marks = [78, 85, 62, 90, 71]
 marks[2] = 95
 marks.append(88)
+print("Updated marks:", marks)
 
 
