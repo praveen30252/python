@@ -1,0 +1,51 @@
+Q5 WEEKLY SALES TOTAL
+sales = [1200, 850, 920, 1500, 700]
+total = 0
+for i in sales:
+    total = total + i
+print("Total sales:", total)
+
+Q6 AVERAGE SALES
+sales = [1200, 850, 920, 1500, 700]
+total = 0
+for i in sales:
+    total = total + i
+average = total / len(sales)
+print("Average sales:", average)
+
+Q7 HOTTEST DAY
+temperatures = [31, 29, 34, 36, 30]
+highest = temperatures[0]
+for i in temperatures:
+    if i > highest:
+        highest = i
+print("Highest temperature:", highest)
+
+Q8 COLDEST DAY
+temperatures = [31, 29, 34, 36, 30]
+lowest = temperatures[0]
+for i in temperatures:
+    if i < lowest:
+        lowest = i
+print("Lowest temperature:", lowest)
+
+Q9  EVEN AND ODD
+numbers = [12, 7, 9, 20, 5, 8]
+even = 0
+odd = 0
+for i in numbers:
+    if i % 2 == 0:
+        even = even + 1
+    else:
+        odd = odd + 1
+print("Even numbers count:", even)
+print("Odd numbers count:", odd)
+
+Q10 STUDENTS WHO PASSED
+marks = [78, 45, 90, 33, 67, 82]
+count = 0
+for i in marks:
+    if i >= 60:
+        count = count + 1
+print("Number of students passed:", count)
+
